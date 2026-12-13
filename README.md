@@ -3,8 +3,9 @@
 > Machine-readable JSON, CSV & Markdown spec benchmark tracking **28 shipping and upcoming local LLM mini-PCs, unified-memory workstations, and home GPUs**. Updated **2026-12-13**.
 
 **Interactive tools:**
-- [Local LLM VRAM & Memory-Bandwidth Tok/s Calculator](https://m904.com/calculator/) — exact HuggingFace `config.json` GQA/MLA KV-cache math, Q8 KV option, and hybrid HBM spill modeling
-- [Live Filterable Directory](https://m904.com/) · [4-Way Compare](https://m904.com/compare/) · [2027 Upcoming GPUs](https://m904.com/releases/2027/) · [Methodology](https://m904.com/methodology/)
+- [Universal Hugging Face `config.json` Fit Checker](https://m904.com/run/) — paste any HF repo to check VRAM, KV cache & decode tok/s across 28 systems
+- [Local Hardware vs Cloud API Break-Even Calculator](https://m904.com/break-even/) · [Open `llama-bench` Suite](https://m904.com/benchmarks/) · [VRAM & Tok/s Calculator](https://m904.com/calculator/)
+- [Live Lab Bench Directory](https://m904.com/) · [4-Way Compare](https://m904.com/compare/) · [2027 Upcoming GPUs](https://m904.com/releases/2027/) · [Methodology](https://m904.com/methodology/)
 - Model hardware guides: [DeepSeek R1 671B](https://m904.com/models/deepseek-r1/) · [Qwen3-235B MoE](https://m904.com/models/qwen3-235b/) · [Llama 4 Scout 109B](https://m904.com/models/llama-4-scout/) · [Llama 70B](https://m904.com/models/llama-70b/) · [Qwen3-32B](https://m904.com/models/qwen3-32b/)
 
 ## Quick Hardware Benchmark Table (Sorted by Memory Bandwidth)
