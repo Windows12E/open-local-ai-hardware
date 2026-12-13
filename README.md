@@ -1,0 +1,48 @@
+# Open Local AI Hardware & Home GPU Dataset
+
+> Machine-readable JSON, CSV & Markdown spec benchmark tracking **28 shipping and upcoming local LLM mini-PCs, unified-memory workstations, and home GPUs**. Updated **2026-12-12**.
+
+**Interactive tools:**
+- [Local LLM VRAM & Memory-Bandwidth Tok/s Calculator](https://m904.com/calculator/) — compute weights + KV cache + realistic decode tok/s for DeepSeek R1, Qwen3-235B, Llama 4 Scout, and custom models
+- [Live Filterable Directory](https://m904.com/) · [Side-by-Side Compare](https://m904.com/compare/) · [2027 Upcoming GPUs](https://m904.com/releases/2027/)
+- Model hardware guides: [DeepSeek R1 671B](https://m904.com/models/deepseek-r1/) · [Qwen3-235B MoE](https://m904.com/models/qwen3-235b/) · [Llama 4 Scout 109B](https://m904.com/models/llama-4-scout/) · [Llama 70B](https://m904.com/models/llama-70b/) · [Qwen3-32B](https://m904.com/models/qwen3-32b/)
+
+## Quick Hardware Benchmark Table (Sorted by Memory Bandwidth)
+
+| System | Maker | Status | VRAM / Unified RAM | Bandwidth | Price | $/GB | TDP | LLM Tier |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [NVIDIA DGX Station (GB300)](https://m904.com/unit/nvidia-dgx-station-gb300/) | NVIDIA & OEMs | Pre-Order (Q1 2027) | **784 GB** (784 GB Coherent (288GB HBM3e)) | **8,000 GB/s** | $35,000–$45,000 (Est.) | $44.6/GB | 1500 W | 671B Full-Speed · Multi-User Serving |
+| [Tinybox v2 (4× RTX 5090 / 128GB)](https://m904.com/unit/tinybox-v2-5090/) | tiny corp | Pre-Order (Early 2027) | **128 GB** (128 GB GDDR7 (4×32 GB)) | **7,168 GB/s** | $25,000 | $195/GB | 1800 W | 70B–120B Blazing · Local Training |
+| [NVIDIA GeForce RTX 6090 (Rubin)](https://m904.com/unit/nvidia-rtx-6090/) | NVIDIA | Prototype (Late 2027 (Est.)) | **48 GB** (32–48 GB GDDR7 (Est.)) | **2,300 GB/s** | $2,199–$2,499 (Est.) | $45.8/GB | 600 W | 70B Q4 ~55+ tok/s (Est.) |
+| [Tenstorrent Blackhole QuietBox](https://m904.com/unit/tenstorrent-blackhole-quietbox/) | Tenstorrent | Pre-Order (Q1 2027) | **128 GB** (128 GB GDDR6 (4×32 GB)) | **2,048 GB/s** | $12,000 | $93.8/GB | 1200 W | 70B Q4 ~45+ tok/s · Open RISC-V |
+| [NVIDIA RTX PRO 6000 Blackwell (96GB)](https://m904.com/unit/nvidia-rtx-pro-6000-blackwell/) | NVIDIA | Shipping (May 2025) | **96 GB** (96 GB ECC GDDR7) | **1,792 GB/s** | $8,999–$10,500 | $93.7/GB | 600 W | 70B Q4 ~42 tok/s · 120B Single GPU |
+| [NVIDIA GeForce RTX 5090 (32GB)](https://m904.com/unit/nvidia-rtx-5090/) | NVIDIA | Shipping (Jan 2025) | **32 GB** (32 GB GDDR7) | **1,792 GB/s** | $1,999–$2,499 | $62.5/GB | 575 W | 32B Q4 ~85 tok/s · 70B Split/2× |
+| [Apple Mac Studio (M5 Ultra)](https://m904.com/unit/apple-mac-studio-m5-ultra/) | Apple | Shipping (Sep 2026) | **512 GB** (96–512 GB Unified Memory) | **1,200 GB/s** | $3,999–$10,499 | $7.8/GB | 270 W | 70B Q4 ~28 tok/s · 671B MoE |
+| [NVIDIA GeForce RTX 4090 (24GB)](https://m904.com/unit/nvidia-rtx-4090/) | NVIDIA | Shipping (Oct 2022) | **24 GB** (24 GB GDDR6X (384-bit)) | **1,008 GB/s** | $1,550–$1,800 (Used) | $64.6/GB | 450 W | 32B Q4 ~48 tok/s · 2× = 70B Q4 |
+| [NVIDIA GeForce RTX 5080 (16GB)](https://m904.com/unit/nvidia-rtx-5080/) | NVIDIA | Shipping (Jan 2025) | **16 GB** (16 GB GDDR7 (256-bit)) | **960 GB/s** | $999 | $62.4/GB | 360 W | 14B–24B Q4 ~75–110 tok/s |
+| [NVIDIA GeForce RTX 3090 (24GB)](https://m904.com/unit/nvidia-rtx-3090/) | NVIDIA | Shipping (Sep 2020) | **24 GB** (24 GB GDDR6X (384-bit)) | **936 GB/s** | $650–$750 (Used) | $27.1/GB | 350 W | 32B Q4 ~42 tok/s · 2× = 70B ~24 tok/s |
+| [Intel Arc Pro B60 Dual (48GB)](https://m904.com/unit/intel-arc-pro-b60-dual-48gb/) | Intel / Maxsun | Pre-Order (Q1 2027 (Retail)) | **48 GB** (48 GB GDDR6 (2×24 GB)) | **912 GB/s** | $1,199 | $25.0/GB | 400 W | 70B Q4 ~18 tok/s · 32B ~38 tok/s |
+| [Apple Mac Studio (M3 Ultra)](https://m904.com/unit/apple-mac-studio-m3-ultra/) | Apple | Shipping (Mar 2025) | **512 GB** (96–512 GB Unified Memory) | **819 GB/s** | $3,199–$8,999 | $6.2/GB | 250 W | 70B Q4 ~19 tok/s · 671B MoE |
+| [Intel Crescent Island (160GB Xe3P)](https://m904.com/unit/intel-crescent-island-gpu/) | Intel | Prototype (H2 2027) | **160 GB** (160 GB LPDDR5X On-Card) | **650 GB/s** | $3,500–$5,000 (Est.) | $21.9/GB | 300 W | 120B–235B MoE Single-Card |
+| [AMD Radeon AI PRO R9700 (32GB)](https://m904.com/unit/amd-radeon-ai-pro-r9700/) | AMD | Shipping (Oct 2025) | **32 GB** (32 GB GDDR6 (256-bit)) | **640 GB/s** | $1,299 | $40.6/GB | 300 W | 32B Q4 ~36 tok/s · 4× = 128 GB |
+| [Apple MacBook Pro (M5 Max 128GB)](https://m904.com/unit/apple-macbook-pro-m5-max/) | Apple | Shipping (Aug 2026) | **128 GB** (128 GB Unified Memory) | **614 GB/s** | $4,699 | $36.7/GB | 110 W | 70B Q4 ~15 tok/s · 32B ~32 tok/s |
+| [Apple Mac Studio (M4 Max 128GB)](https://m904.com/unit/apple-mac-studio-m4-max/) | Apple | Shipping (Mar 2025) | **128 GB** (128 GB Unified Memory) | **546 GB/s** | $3,499 | $27.3/GB | 145 W | 70B Q4 ~13 tok/s · 32B ~28 tok/s |
+| [AMD Gorgon Halo / Medusa Halo (192GB)](https://m904.com/unit/amd-gorgon-halo-192gb/) | AMD & OEMs | Pre-Order (H1 2027) | **192 GB** (192 GB Unified LPDDR5X) | **300 GB/s** | $2,499–$3,299 (Est.) | $13.0/GB | 140 W | 70B Q8 · 235B MoE Q4 Local |
+| [NVIDIA DGX Spark](https://m904.com/unit/nvidia-dgx-spark/) | NVIDIA | Shipping (Oct 2025) | **128 GB** (128 GB Unified LPDDR5X) | **273 GB/s** | $3,999–$4,999 | $31.2/GB | 170 W | 70B Q4 ~7 tok/s · 200B FP4 |
+| [ASUS Ascent GX10](https://m904.com/unit/asus-ascent-gx10/) | ASUS | Shipping (Nov 2025) | **128 GB** (128 GB Unified LPDDR5X) | **273 GB/s** | $3,499 | $27.3/GB | 170 W | 70B Q4 ~7 tok/s · 200B FP4 |
+| [Dell Pro Max with GB10](https://m904.com/unit/dell-pro-max-gb10/) | Dell | Shipping (Dec 2025) | **128 GB** (128 GB Unified LPDDR5X) | **273 GB/s** | $3,999 | $31.2/GB | 170 W | 70B Q4 ~7 tok/s · 200B FP4 |
+| [NVIDIA Jetson AGX Thor Dev Kit](https://m904.com/unit/nvidia-jetson-agx-thor/) | NVIDIA | Pre-Order (Q1 2027 (General)) | **128 GB** (128 GB Unified LPDDR5X) | **273 GB/s** | $3,499 | $27.3/GB | 130 W | Real-Time VLA · 70B Q4 ~8 tok/s |
+| [Apple Mac mini (M4 Pro 64GB)](https://m904.com/unit/apple-mac-mini-m4-pro/) | Apple | Shipping (Nov 2024) | **64 GB** (64 GB Unified Memory) | **273 GB/s** | $2,199 | $34.4/GB | 75 W | 32B Q4 ~13 tok/s · 70B Q4 ~6.5 tok/s |
+| [Framework Desktop (Strix Halo 128GB)](https://m904.com/unit/framework-desktop-strix-halo/) | Framework | Shipping (Aug 2025) | **128 GB** (128 GB Unified LPDDR5X-8000) | **256 GB/s** | $1,999 | $15.6/GB | 120 W | 70B Q4 ~6.5 tok/s · 32B ~14 tok/s |
+| [GMKtec EVO-X2 (128GB)](https://m904.com/unit/gmktec-evo-x2/) | GMKtec | Shipping (May 2025) | **128 GB** (128 GB Unified LPDDR5X-8000) | **256 GB/s** | $1,799 | $14.1/GB | 140 W | 70B Q4 ~6.5 tok/s · MoE 30B ~45 tok/s |
+| [HP Z2 Mini G1a (128GB)](https://m904.com/unit/hp-z2-mini-g1a/) | HP | Shipping (Jun 2025) | **128 GB** (128 GB Unified LPDDR5X-8000) | **256 GB/s** | $2,599 | $20.3/GB | 120 W | 70B Q4 ~6.5 tok/s · 32B ~14 tok/s |
+| [ASUS ROG Flow Z13 (128GB Strix Halo)](https://m904.com/unit/asus-rog-flow-z13-128gb/) | ASUS | Shipping (Mar 2025) | **128 GB** (128 GB Unified LPDDR5X-8000) | **256 GB/s** | $2,799 | $21.9/GB | 80 W | 70B Q4 ~6 tok/s · MoE 30B ~40 tok/s |
+| [NVIDIA Jetson Orin Nano Super](https://m904.com/unit/nvidia-jetson-orin-nano-super/) | NVIDIA | Shipping (Dec 2024) | **8 GB** (8 GB Unified LPDDR5) | **102 GB/s** | $249 | $31.1/GB | 25 W | 3B–8B Q4 ~15–28 tok/s · Vision |
+| [Raspberry Pi 5 + AI HAT+ 2 (40 TOPS)](https://m904.com/unit/raspberry-pi-5-ai-hat/) | Raspberry Pi | Shipping (Jan 2026) | **16 GB** (16 GB Host + 8 GB NPU RAM) | **34 GB/s** | $210 | $13.1/GB | 15 W | 1.5B–7B Q4 Edge · 40 TOPS Vision |
+
+## Files in This Repository
+- `data/hardware.json` — full structured JSON dataset (identical to [`https://m904.com/data/catalog.json`](https://m904.com/data/catalog.json))
+- `data/hardware.csv` — flat CSV ready for Pandas, DuckDB, or spreadsheets
+
+## Contributing & Corrections
+Spotted an updated MSRP, real-world `llama.cpp` / MLX tok/s benchmark, or missing local AI rig? Open an issue or PR with a primary source link.
