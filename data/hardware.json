@@ -1,7 +1,7 @@
 {
   "site": "M904",
   "url": "https://m904.com",
-  "updatedDate": "2026-12-13",
+  "updatedDate": "2026-12-14",
   "count": 28,
   "units": [
     {
@@ -17,10 +17,10 @@
       "releaseDate": "Oct 2025",
       "releaseDateSort": "2025-10",
       "shipWindow": "Shipping direct & OEM partners",
-      "priceDisplay": "$3,999\u2013$4,999",
-      "priceMinUsd": 3999,
-      "pricePerGb": "$31.2/GB",
-      "priceModel": "Founders Edition (128 GB unified \u00b7 4 TB NVMe)",
+      "priceDisplay": "$6,950 (128GB)",
+      "priceMinUsd": 6950,
+      "pricePerGb": "$54.3/GB",
+      "priceModel": "128 GB / 4 TB Founders Edition ($6,950; 64 GB OEM SKU starts at $4,999)",
       "targetBuyer": "Indie Dev",
       "specs": {
         "memoryGb": 128,
@@ -38,7 +38,7 @@
       "officialUrl": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
       "profileUrl": "https://m904.com/unit/nvidia-dgx-spark/",
       "imageUrl": "https://m904.com/images/units/nvidia-dgx-spark.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "apple-mac-studio-m5-ultra",
@@ -53,10 +53,10 @@
       "releaseDate": "Sep 2026",
       "releaseDateSort": "2026-09",
       "shipWindow": "Shipping globally",
-      "priceDisplay": "$10,499 (512GB)",
-      "priceMinUsd": 10499,
-      "pricePerGb": "$20.5/GB",
-      "priceModel": "512 GB flagship SKU ($10,499; 96 GB base starts at $3,999)",
+      "priceDisplay": "$22,299 (512GB)",
+      "priceMinUsd": 22299,
+      "pricePerGb": "$43.6/GB",
+      "priceModel": "512 GB flagship SKU ($22,299 w/ 36c/80c + 1 TB; 96 GB base starts at $5,499)",
       "targetBuyer": "Pro Workstation",
       "specs": {
         "memoryGb": 512,
@@ -74,7 +74,7 @@
       "officialUrl": "https://www.apple.com/mac-studio/",
       "profileUrl": "https://m904.com/unit/apple-mac-studio-m5-ultra/",
       "imageUrl": "https://m904.com/images/units/apple-mac-studio-m5-ultra.webp",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "apple-mac-studio-m3-ultra",
@@ -161,10 +161,10 @@
       "releaseDate": "Aug 2025",
       "releaseDateSort": "2025-08",
       "shipWindow": "Shipping direct globally",
-      "priceDisplay": "$1,999",
-      "priceMinUsd": 1999,
-      "pricePerGb": "$15.6/GB",
-      "priceModel": "Ryzen AI Max+ 395 \u00b7 128 GB LPDDR5X (modular tiles)",
+      "priceDisplay": "$3,449 (128GB)",
+      "priceMinUsd": 3449,
+      "pricePerGb": "$26.9/GB",
+      "priceModel": "Ryzen AI Max+ 395 \u00b7 128 GB DIY ($3,449; 192 GB PRO 495 starts at $6,799)",
       "targetBuyer": "Home Lab",
       "specs": {
         "memoryGb": 128,
@@ -178,11 +178,11 @@
         "formFactor": "4.5 L modular Mini-ITX desktop \u00b7 120mm Noctua fan option"
       },
       "summary": "Repairable 4.5-liter Mini-ITX Linux powerhouse packing AMD\u2019s 16-core Ryzen AI Max+ 395 (40 RDNA 3.5 CUs) and 128 GB of unified 256 GB/s LPDDR5X \u2014 up to 112 GB allocatable to the GPU under Linux.",
-      "differentiator": "At $15.60 per GB of GPU-accessible RAM ($1,999 total), Framework Desktop is the lowest-friction open Linux box for 70B\u2013120B local LLMs with quiet 120mm Noctua fan cooling.",
+      "differentiator": "Even after 2026 LPDDR5X memory price hikes raised the 128 GB tier from $1,999 to $3,449 ($26.9/GB), Framework Desktop remains a standout modular Linux box with quiet 120mm Noctua cooling.",
       "officialUrl": "https://frame.work/desktop",
       "profileUrl": "https://m904.com/unit/framework-desktop-strix-halo/",
       "imageUrl": "https://m904.com/images/units/framework-desktop-strix-halo.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "gmktec-evo-x2",
@@ -197,10 +197,10 @@
       "releaseDate": "May 2025",
       "releaseDateSort": "2025-05",
       "shipWindow": "In stock globally",
-      "priceDisplay": "$1,799",
-      "priceMinUsd": 1799,
-      "pricePerGb": "$14.1/GB",
-      "priceModel": "Complete box (Ryzen AI Max+ 395 \u00b7 128 GB \u00b7 2 TB SSD)",
+      "priceDisplay": "$3,499 (128GB)",
+      "priceMinUsd": 3499,
+      "pricePerGb": "$27.3/GB",
+      "priceModel": "Complete box (Ryzen AI Max+ 395 \u00b7 128 GB \u00b7 2 TB SSD; up from $1,799 launch)",
       "targetBuyer": "Home Lab",
       "specs": {
         "memoryGb": 128,
@@ -213,12 +213,12 @@
         "aiStack": "ROCm \u00b7 Vulkan llama.cpp \u00b7 Lemonade SDK \u00b7 LM Studio",
         "formFactor": "Compact dual-fan aluminum mini-PC \u00b7 140 W peak mode"
       },
-      "summary": "Ultra-compact turnkey AMD Strix Halo mini-PC delivering 128 GB unified LPDDR5X and a 2 TB NVMe SSD straight out of the box at the lowest entry price in its class.",
-      "differentiator": "Undercuts Framework Desktop and HP Z2 Mini G1a while shipping completely assembled with dual USB4, 2.5GbE, and a physical performance-profile toggle up to 140 W.",
+      "summary": "Ultra-compact turnkey AMD Strix Halo mini-PC delivering 128 GB unified LPDDR5X and a 2 TB NVMe SSD straight out of the box with a 140 W performance profile.",
+      "differentiator": "Ships completely assembled with dual USB4, 2.5GbE, and a 2 TB NVMe SSD \u2014 though late-2026 LPDDR5X inflation lifted 128 GB retail pricing from $1,799 launch levels to ~$3,499\u2013$3,649.",
       "officialUrl": "https://www.gmktec.com/",
       "profileUrl": "https://m904.com/unit/gmktec-evo-x2/",
       "imageUrl": "https://m904.com/images/units/gmktec-evo-x2.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "asus-ascent-gx10",
@@ -233,10 +233,10 @@
       "releaseDate": "Nov 2025",
       "releaseDateSort": "2025-11",
       "shipWindow": "Shipping retail globally",
-      "priceDisplay": "$3,499",
-      "priceMinUsd": 3499,
-      "pricePerGb": "$27.3/GB",
-      "priceModel": "128 GB unified \u00b7 1 TB / 4 TB NVMe options",
+      "priceDisplay": "$6,950 (128GB)",
+      "priceMinUsd": 6950,
+      "pricePerGb": "$54.3/GB",
+      "priceModel": "128 GB unified SKU (~$6,950 street; 64 GB GB10 SKU starts at $4,999)",
       "targetBuyer": "Indie Dev",
       "specs": {
         "memoryGb": 128,
@@ -249,12 +249,12 @@
         "aiStack": "NVIDIA DGX OS \u00b7 CUDA, TensorRT-LLM, vLLM, Ollama",
         "formFactor": "150\u00d7150\u00d751mm machined silver-grey chassis"
       },
-      "summary": "ASUS\u2019s official partner build of NVIDIA\u2019s GB10 Grace Blackwell AI desktop \u2014 identical 128 GB unified memory, 1 PFLOP FP4, and 200G ConnectX-7 clustering in a lower-cost 1 TB entry tier.",
-      "differentiator": "Saves $500+ over the NVIDIA-branded DGX Spark Founders Edition while running the exact same NVIDIA DGX OS image and supporting 2-box 256 GB RoCE linking.",
+      "summary": "ASUS\u2019s official partner build of NVIDIA\u2019s GB10 Grace Blackwell AI desktop \u2014 identical 128 GB unified memory, 1 PFLOP FP4, and 200G ConnectX-7 clustering running NVIDIA DGX OS.",
+      "differentiator": "Bit-for-bit compute parity with NVIDIA DGX Spark across 128 GB (~$6,950) and the October 2026 64 GB ($4,999) partner SKUs, backed by global ASUS channel availability.",
       "officialUrl": "https://www.asus.com/",
       "profileUrl": "https://m904.com/unit/asus-ascent-gx10/",
       "imageUrl": "https://m904.com/images/units/asus-ascent-gx10.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "dell-pro-max-gb10",
@@ -269,10 +269,10 @@
       "releaseDate": "Dec 2025",
       "releaseDateSort": "2025-12",
       "shipWindow": "Shipping direct & enterprise",
-      "priceDisplay": "$3,999",
-      "priceMinUsd": 3999,
-      "pricePerGb": "$31.2/GB",
-      "priceModel": "Enterprise warranty \u00b7 128 GB unified \u00b7 2 TB/4 TB",
+      "priceDisplay": "$6,950 (128GB)",
+      "priceMinUsd": 6950,
+      "pricePerGb": "$54.3/GB",
+      "priceModel": "128 GB enterprise SKU (~$6,950; 64 GB GB10 SKU starts at $4,999)",
       "targetBuyer": "Enterprise",
       "specs": {
         "memoryGb": 128,
@@ -290,7 +290,7 @@
       "officialUrl": "https://www.dell.com/",
       "profileUrl": "https://m904.com/unit/dell-pro-max-gb10/",
       "imageUrl": "https://m904.com/images/units/dell-pro-max-gb10.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "hp-z2-mini-g1a",
@@ -304,11 +304,11 @@
       "stageLabel": "Shipping",
       "releaseDate": "Jun 2025",
       "releaseDateSort": "2025-06",
-      "shipWindow": "Shipping globally (G3a 192GB announced)",
-      "priceDisplay": "$2,599",
+      "shipWindow": "Shipping globally (192 GB G3a ships Feb 2027)",
+      "priceDisplay": "$2,599+",
       "priceMinUsd": 2599,
       "pricePerGb": "$20.3/GB",
-      "priceModel": "ISV-certified workstation \u00b7 Internal 300 W PSU",
+      "priceModel": "ISV-certified workstation \u00b7 Internal 300 W PSU (128 GB SKU varies by DRAM)",
       "targetBuyer": "Pro Workstation",
       "specs": {
         "memoryGb": 128,
@@ -326,7 +326,7 @@
       "officialUrl": "https://www.hp.com/us-en/workstations/z2-mini-a.html",
       "profileUrl": "https://m904.com/unit/hp-z2-mini-g1a/",
       "imageUrl": "https://m904.com/images/units/hp-z2-mini-g1a.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "apple-mac-mini-m4-pro",
@@ -446,13 +446,13 @@
       "categoryLabel": "Upcoming 2027",
       "stage": "preorder",
       "stageLabel": "Pre-Order",
-      "releaseDate": "Q1 2027",
-      "releaseDateSort": "2027-02",
-      "shipWindow": "OEM rollout Q1 2027 (ASUS/Dell/HP/MSI)",
-      "priceDisplay": "$35,000\u2013$45,000 (Est.)",
-      "priceMinUsd": 35000,
-      "pricePerGb": "$46.8/GB",
-      "priceModel": "Deskside tower via ASUS, Dell, HP, Boxx & Lambda (estimated OEM street pricing)",
+      "releaseDate": "2026\u2013Q1 2027",
+      "releaseDateSort": "2026-12",
+      "shipWindow": "OEM orders open (MSI/Exxact/ASUS/Dell/HP)",
+      "priceDisplay": "$85,000\u2013$100,000+",
+      "priceMinUsd": 85000,
+      "pricePerGb": "$114/GB",
+      "priceModel": "OEM towers (MSI WS300 ~$85K; Exxact $94,930; ASUS/Dell/HP ~$99K+)",
       "targetBuyer": "Enterprise",
       "specs": {
         "memoryGb": 748,
@@ -460,19 +460,19 @@
         "bandwidthGbs": 7100,
         "hbmGb": 252,
         "spillBandwidthGbs": 396,
-        "tdpW": 1500,
+        "tdpW": 1600,
         "llmTier": "\u2264235 GB HBM3e Tier \u00b7 671B Hybrid Tier",
         "compute": "NVIDIA GB300 Grace Blackwell Ultra (72-core Grace + Blackwell Ultra \u00b7 20 PFLOPS FP4)",
         "interconnect": "NVIDIA ConnectX-8 SuperNIC (800Gb/s) \u00b7 PCIe Gen 6",
         "aiStack": "NVIDIA DGX OS \u00b7 CUDA, TensorRT-LLM, vLLM, PyTorch Fine-Tuning",
-        "formFactor": "Deskside workstation tower \u00b7 Standard AC power outlet"
+        "formFactor": "Deskside workstation tower \u00b7 20A / 2,400 W dedicated AC circuit recommended"
       },
       "summary": "A Grace Blackwell Ultra GB300 superchip packed into a wall-outlet deskside tower with 748 GB of coherent memory: 252 GB GPU-local HBM3e (7.1 TB/s) plus 496 GB Grace LPDDR5X (396 GB/s) linked over 900 GB/s NVLink-C2C.",
       "differentiator": "Models fitting within the 252 GB HBM3e tier run at multi-terabyte/sec speeds, while 400B\u2013671B models spill smoothly into the 496 GB LPDDR5X tier over NVLink-C2C without PCIe bottlenecks.",
       "officialUrl": "https://www.nvidia.com/en-us/products/workstations/dgx-station/",
       "profileUrl": "https://m904.com/unit/nvidia-dgx-station-gb300/",
       "imageUrl": "https://m904.com/images/units/nvidia-dgx-station-gb300.webp",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "nvidia-rtx-6090",
@@ -513,38 +513,38 @@
     {
       "slug": "amd-gorgon-halo-192gb",
       "code": "M904-UP03",
-      "name": "AMD Gorgon Halo / Medusa Halo (192GB)",
+      "name": "AMD Gorgon Halo 192GB (PRO 495 / Z2 Mini G3a)",
       "maker": "AMD",
       "country": "United States",
       "category": "upcoming-ai",
       "categoryLabel": "Upcoming 2027",
       "stage": "preorder",
       "stageLabel": "Pre-Order",
-      "releaseDate": "H1 2027",
-      "releaseDateSort": "2027-04",
-      "shipWindow": "CES 2027 debut \u00b7 Shipping H1 2027",
-      "priceDisplay": "$2,499\u2013$3,299 (Est.)",
-      "priceMinUsd": 2499,
-      "pricePerGb": "$13.0/GB",
-      "priceModel": "HP Z2 Mini G3a, Framework & mini-PC OEM refreshes",
+      "releaseDate": "Nov 2026\u2013Feb 2027",
+      "releaseDateSort": "2027-02",
+      "shipWindow": "Framework batches shipping \u00b7 HP Z2 Mini G3a Feb 2027",
+      "priceDisplay": "$6,799 (192GB)",
+      "priceMinUsd": 6799,
+      "pricePerGb": "$35.4/GB",
+      "priceModel": "Framework Desktop 192 GB DIY ($6,799; pre-built $7,449); HP Z2 Mini G3a Feb 2027",
       "targetBuyer": "Home Lab",
       "specs": {
         "memoryGb": 192,
-        "memoryLabel": "192 GB Unified LPDDR5X",
-        "bandwidthGbs": 300,
-        "tdpW": 140,
+        "memoryLabel": "192 GB Unified LPDDR5X-8533/8000",
+        "bandwidthGbs": 273,
+        "tdpW": 120,
         "llmTier": "70B Q8 \u00b7 235B MoE Q4 Local",
-        "compute": "AMD Ryzen AI Max 400-series Refresh (16 Zen 5+ cores \u00b7 40\u201348 CU iGPU)",
-        "interconnect": "Dual USB4 v2 \u00b7 10GbE \u00b7 PCIe Gen 5 NVMe",
-        "aiStack": "Linux ROCm 7 \u00b7 Vulkan llama.cpp \u00b7 Ollama \u00b7 vLLM",
-        "formFactor": "Compact 3\u20135 L workstation & Mini-ITX motherboards"
+        "compute": "AMD Ryzen AI Max+ PRO 495 (16 Zen 5 cores @ 5.2 GHz \u00b7 Radeon 8065S 40-CU @ 3.0 GHz)",
+        "interconnect": "Dual Thunderbolt 4 / USB4 \u00b7 2.5GbE / opt. 10GbE \u00b7 Wi-Fi 7 \u00b7 Dual M.2 NVMe",
+        "aiStack": "Linux ROCm 7 \u00b7 Fedora 44 \u00b7 Vulkan llama.cpp \u00b7 Ollama \u00b7 vLLM",
+        "formFactor": "2.87 L HP Z2 Mini G3a (internal PSU) & 4.5 L Framework Mini-ITX"
       },
-      "summary": "AMD\u2019s successor to Strix Halo pushing unified LPDDR5X capacity to 192 GB (and higher memory speeds on a 256-bit/384-bit roadmap) across HP Z2 Mini G3a and compact AI desktops.",
-      "differentiator": "Breaks the 128 GB wall on sub-$3,500 x86 Linux mini-PCs \u2014 unlocking full 120B\u2013235B MoE quantizations locally without paying Apple Ultra pricing.",
-      "officialUrl": "https://www.amd.com/",
+      "summary": "AMD\u2019s Ryzen AI Max+ PRO 495 (\"Gorgon Halo\") pushes unified LPDDR5X capacity to 192 GB (up to 160 GB allocatable to the 40-CU Radeon 8065S iGPU) in the newly announced HP Z2 Mini G3a and Framework Desktop.",
+      "differentiator": "Breaks the 128 GB x86 mini-PC ceiling \u2014 fitting Qwen3-235B-A22B Q4_K_M (~144 GB) completely inside a single 2.87 L internal-PSU workstation or Mini-ITX desktop.",
+      "officialUrl": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-brings-ai-closer-to-where-work-happens.html",
       "profileUrl": "https://m904.com/unit/amd-gorgon-halo-192gb/",
       "imageUrl": "https://m904.com/images/units/amd-gorgon-halo-192gb.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "intel-crescent-island-gpu",
@@ -590,15 +590,15 @@
       "country": "Canada",
       "category": "upcoming-ai",
       "categoryLabel": "Upcoming 2027",
-      "stage": "preorder",
-      "stageLabel": "Pre-Order",
-      "releaseDate": "Q1 2027",
-      "releaseDateSort": "2027-03",
-      "shipWindow": "Pre-order shipping Q1 2027",
-      "priceDisplay": "$12,000",
-      "priceMinUsd": 12000,
-      "pricePerGb": "$93.8/GB",
-      "priceModel": "Complete liquid-cooled 4\u00d7 Blackhole P150 workstation",
+      "stage": "shipping",
+      "stageLabel": "Shipping",
+      "releaseDate": "Q2 2026",
+      "releaseDateSort": "2026-05",
+      "shipWindow": "Shipping globally (120V TT-QuietBox 2)",
+      "priceDisplay": "$9,999",
+      "priceMinUsd": 9999,
+      "pricePerGb": "$78.1/GB",
+      "priceModel": "TT-QuietBox 2 liquid-cooled 4\u00d7 Blackhole workstation (120V outlet)",
       "targetBuyer": "Indie Dev",
       "specs": {
         "memoryGb": 128,
@@ -616,7 +616,7 @@
       "officialUrl": "https://tenstorrent.com/",
       "profileUrl": "https://m904.com/unit/tenstorrent-blackhole-quietbox/",
       "imageUrl": "https://m904.com/images/units/tenstorrent-blackhole-quietbox.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "tinybox-v2-5090",
@@ -667,10 +667,10 @@
       "releaseDate": "May 2025",
       "releaseDateSort": "2025-05",
       "shipWindow": "Shipping globally (Workstation & Max-Q)",
-      "priceDisplay": "$8,999\u2013$10,500",
-      "priceMinUsd": 8999,
-      "pricePerGb": "$93.7/GB",
-      "priceModel": "Workstation 600 W & Max-Q 300 W blower SKUs",
+      "priceDisplay": "$16,000",
+      "priceMinUsd": 16000,
+      "pricePerGb": "$167/GB",
+      "priceModel": "NVIDIA US Marketplace MSRP ($16,000; up 87% from $8,565 launch)",
       "targetBuyer": "Pro Workstation",
       "specs": {
         "memoryGb": 96,
@@ -688,7 +688,7 @@
       "officialUrl": "https://www.nvidia.com/en-us/workstations/rtx-pro-6000-blackwell-workstation-edition/",
       "profileUrl": "https://m904.com/unit/nvidia-rtx-pro-6000-blackwell/",
       "imageUrl": "https://m904.com/images/units/nvidia-rtx-pro-6000-blackwell.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "nvidia-rtx-5090",
@@ -702,11 +702,11 @@
       "stageLabel": "Shipping",
       "releaseDate": "Jan 2025",
       "releaseDateSort": "2025-01",
-      "shipWindow": "In stock globally",
-      "priceDisplay": "$1,999\u2013$2,499",
-      "priceMinUsd": 1999,
-      "pricePerGb": "$62.5/GB",
-      "priceModel": "Founders Edition ($1,999 MSRP) & AIB partner cards",
+      "shipWindow": "Constrained retail (street $6,500+)",
+      "priceDisplay": "$6,500+ ($1,999 MSRP)",
+      "priceMinUsd": 6500,
+      "pricePerGb": "$203/GB",
+      "priceModel": "Dec 2026 retail street ~$6,500\u2013$7,500 ($1,999 launch MSRP)",
       "targetBuyer": "Indie Dev",
       "specs": {
         "memoryGb": 32,
@@ -724,7 +724,7 @@
       "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
       "profileUrl": "https://m904.com/unit/nvidia-rtx-5090/",
       "imageUrl": "https://m904.com/images/units/nvidia-rtx-5090.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "intel-arc-pro-b60-dual-48gb",
@@ -734,15 +734,15 @@
       "country": "United States",
       "category": "gpus",
       "categoryLabel": "Local AI GPU",
-      "stage": "preorder",
-      "stageLabel": "Pre-Order",
-      "releaseDate": "Q1 2027 (Retail)",
-      "releaseDateSort": "2027-01",
-      "shipWindow": "Partner retail ramping Q1 2027",
-      "priceDisplay": "$1,199",
-      "priceMinUsd": 1199,
-      "pricePerGb": "$25.0/GB",
-      "priceModel": "Maxsun / OEM dual-GPU 48 GB workstation blower card",
+      "stage": "shipping",
+      "stageLabel": "Shipping",
+      "releaseDate": "2026",
+      "releaseDateSort": "2026-08",
+      "shipWindow": "Shipping via EU/US workstation partners",
+      "priceDisplay": "$1,500\u2013$2,150",
+      "priceMinUsd": 1500,
+      "pricePerGb": "$31.3/GB",
+      "priceModel": "Maxsun Dual 48 GB Turbo/Passive/Liquid (~\u20ac1,500 EU / ~$1,930\u2013$2,155 US channel)",
       "targetBuyer": "Home Lab",
       "specs": {
         "memoryGb": 48,
@@ -755,12 +755,12 @@
         "aiStack": "Intel AI Playground \u00b7 Linux IPEX-LLM \u00b7 vLLM \u00b7 llama.cpp SYCL/Vulkan",
         "formFactor": "Dual-slot turbo blower workstation PCIe card"
       },
-      "summary": "The ultimate disruptor in $/GB VRAM: two Intel Battlemage BMG-G21 GPUs fused onto one dual-slot blower card for 48 GB total GDDR6 at ~$1,199 ($25/GB!).",
-      "differentiator": "Gives home-lab builders 48 GB of dedicated GPU VRAM in a single slot (requires PCIe x8/x8 bifurcation) \u2014 run 70B Q4 completely on GPU for a fraction of RTX 5090 or RTX PRO 6000 cost.",
+      "summary": "The ultimate disruptor in $/GB VRAM: two Intel Battlemage BMG-G21 GPUs fused onto one dual-slot blower card for 48 GB total GDDR6 starting near \u20ac1,500 / ~$1,500\u2013$2,150.",
+      "differentiator": "Gives home-lab builders 48 GB of dedicated GPU VRAM in a single slot (requires PCIe x8/x8 bifurcation) \u2014 available in Turbo blower, passive, and single-slot liquid variants at a fraction of RTX 5090 street prices.",
       "officialUrl": "https://www.intel.com/",
       "profileUrl": "https://m904.com/unit/intel-arc-pro-b60-dual-48gb/",
       "imageUrl": "https://m904.com/images/units/intel-arc-pro-b60-dual-48gb.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "amd-radeon-ai-pro-r9700",
@@ -914,15 +914,15 @@
       "country": "United States",
       "category": "edge-boxes",
       "categoryLabel": "Edge Dev Kit",
-      "stage": "preorder",
-      "stageLabel": "Pre-Order",
-      "releaseDate": "Q1 2027 (General)",
-      "releaseDateSort": "2027-01",
-      "shipWindow": "Dev Kit shipping \u00b7 Volume Q1 2027",
-      "priceDisplay": "$3,499",
-      "priceMinUsd": 3499,
-      "pricePerGb": "$27.3/GB",
-      "priceModel": "Official NVIDIA Developer Kit (128 GB \u00b7 2,070 FP4 TFLOPS)",
+      "stage": "shipping",
+      "stageLabel": "Shipping",
+      "releaseDate": "2026",
+      "releaseDateSort": "2026-07",
+      "shipWindow": "Shipping via NVIDIA partners (tight supply)",
+      "priceDisplay": "$5,499",
+      "priceMinUsd": 5499,
+      "pricePerGb": "$43.0/GB",
+      "priceModel": "Official NVIDIA Developer Kit ($5,499; up 57% from $3,499 launch)",
       "targetBuyer": "Enterprise",
       "specs": {
         "memoryGb": 128,
@@ -940,7 +940,7 @@
       "officialUrl": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
       "profileUrl": "https://m904.com/unit/nvidia-jetson-agx-thor/",
       "imageUrl": "https://m904.com/images/units/nvidia-jetson-agx-thor.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "nvidia-jetson-orin-nano-super",
@@ -955,10 +955,10 @@
       "releaseDate": "Dec 2024",
       "releaseDateSort": "2024-12",
       "shipWindow": "In stock globally",
-      "priceDisplay": "$249",
-      "priceMinUsd": 249,
-      "pricePerGb": "$31.1/GB",
-      "priceModel": "Complete Developer Kit ($249)",
+      "priceDisplay": "$399",
+      "priceMinUsd": 399,
+      "pricePerGb": "$49.9/GB",
+      "priceModel": "Complete Developer Kit ($399; up 60% from $249 launch)",
       "targetBuyer": "Home Lab",
       "specs": {
         "memoryGb": 8,
@@ -971,12 +971,12 @@
         "aiStack": "JetPack 6 \u00b7 CUDA, Ollama, llama.cpp, TensorRT, ROS 2",
         "formFactor": "Palm-sized 25 W developer board w/ active heatsink"
       },
-      "summary": "The $249 gateway to real CUDA edge AI: 67 INT8 TOPS, 8 GB 102 GB/s unified memory, and 25 W Super mode running 3B\u20138B local LLMs, Whisper, and live vision pipelines.",
-      "differentiator": "Half the launch price of the original Orin Nano with 1.7\u00d7 the generative AI speed \u2014 ideal for smart-home voice assistants, Frigate NVR, and student robotics.",
+      "summary": "Compact gateway to real CUDA edge AI: 67 INT8 TOPS, 8 GB 102 GB/s unified memory, and 25 W Super mode running 3B\u20138B local LLMs, Whisper, and live vision pipelines.",
+      "differentiator": "Even after NVIDIA\u2019s July 2026 hike from $249 to $399, Orin Nano Super remains the most accessible full-CUDA robotics and 25 W smart-home edge kit.",
       "officialUrl": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
       "profileUrl": "https://m904.com/unit/nvidia-jetson-orin-nano-super/",
       "imageUrl": "https://m904.com/images/units/nvidia-jetson-orin-nano-super.webp",
-      "lastVerified": "2026-12-12"
+      "lastVerified": "2026-12-14"
     },
     {
       "slug": "raspberry-pi-5-ai-hat",
