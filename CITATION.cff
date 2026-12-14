@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these local AI hardware specs or llama-bench measurements, please cite this dataset."
+title: "M904 Open Local AI Hardware & Verified llama-bench Dataset"
+type: dataset
+license: CC-BY-4.0
+url: "https://m904.com/benchmarks/"
+repository-code: "https://github.com/Windows12E/open-local-ai-hardware"
+authors:
+  - name: "M904 Hardware Index Contributors"
+date-released: "2026-12-14"
