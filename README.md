@@ -49,18 +49,18 @@ Reproducible `llama-bench -fa 1 -ngl 99 -r 3 -o json` runs across `pp512` and `t
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | NVIDIA H100 80GB HBM3 (79 GB) | `Llama-3.3-70B-Instruct-Q4_K_M.gguf` | 1125.6 | **41.9** | 40.0 | 37.6 | 53.2% | `e1d0e16f7` |
 | NVIDIA RTX PRO 6000 Blackwell Workstation Edition (95 GB) | `Llama-3.3-70B-Instruct-Q4_K_M.gguf` | 1062.5 | **24.9** | 23.1 | 22.7 | 59.1% | `e1d0e16f7` |
-| 2× NVIDIA GeForce RTX 4090 (47 GB) | `Llama-3.3-70B-Instruct-Q4_K_M.gguf` | 1510.1 | **21.5** | 20.5 | 19.0 | 45.4% | `e1d0e16f7` |
+| 2× NVIDIA GeForce RTX 4090 (47 GB) | `Llama-3.3-70B-Instruct-Q4_K_M.gguf` | 1510.1 | **21.5** | 20.5 | 19.0 | 90.8% | `e1d0e16f7` |
 | NVIDIA RTX 6000 Ada Generation (47 GB) | `Llama-3.3-70B-Instruct-Q4_K_M.gguf` | 951.9 | **20.0** | 19.1 | 17.7 | 88.6% | `e1d0e16f7` |
 | NVIDIA H100 80GB HBM3 (79 GB) | `Qwen_Qwen3-32B-Q4_K_M.gguf` | 2260.5 | **76.0** | 71.0 | 64.9 | 44.8% | `e1d0e16f7` |
 | NVIDIA GeForce RTX 5090 (31 GB) | `Qwen_Qwen3-32B-Q4_K_M.gguf` | 2666.8 | **71.1** | 65.1 | 60.2 | 78.4% | `e1d0e16f7` |
 | NVIDIA RTX PRO 6000 Blackwell Workstation Edition (95 GB) | `Qwen_Qwen3-32B-Q4_K_M.gguf` | 2433.2 | **53.3** | 47.2 | 46.3 | 58.8% | `e1d0e16f7` |
-| 2× NVIDIA GeForce RTX 4090 (47 GB) | `Qwen_Qwen3-32B-Q4_K_M.gguf` | 2991.5 | **44.8** | 41.5 | 36.8 | 44.0% | `e1d0e16f7` |
+| 2× NVIDIA GeForce RTX 4090 (47 GB) | `Qwen_Qwen3-32B-Q4_K_M.gguf` | 2991.5 | **44.8** | 41.5 | 36.8 | 87.9% | `e1d0e16f7` |
 | NVIDIA RTX 6000 Ada Generation (47 GB) | `Qwen_Qwen3-32B-Q4_K_M.gguf` | 2122.9 | **41.8** | 38.8 | 34.4 | 86.0% | `e1d0e16f7` |
 | NVIDIA A100-SXM4-40GB (40 GB) | `Qwen_Qwen3-32B-Q4_K_M.gguf` | 1257.6 | **40.4** | 38.7 | 35.3 | 51.4% | `e1d0e16f7` |
 | NVIDIA GeForce RTX 5090 (31 GB) | `Qwen2.5-7B-Instruct-Q4_K_M.gguf` | 16300.4 | **292.6** | 271.1 | 242.8 | 76.4% | `e1d0e16f7` |
 | NVIDIA H100 80GB HBM3 (79 GB) | `Qwen2.5-7B-Instruct-Q4_K_M.gguf` | 10611.8 | **282.0** | 261.6 | 233.9 | 39.4% | `e1d0e16f7` |
 | NVIDIA RTX PRO 6000 Blackwell Workstation Edition (95 GB) | `Qwen2.5-7B-Instruct-Q4_K_M.gguf` | 13033.3 | **226.3** | 207.7 | 193.9 | 59.1% | `e1d0e16f7` |
-| 2× NVIDIA GeForce RTX 4090 (47 GB) | `Qwen2.5-7B-Instruct-Q4_K_M.gguf` | 12054.5 | **184.6** | 171.0 | 151.3 | 42.8% | `e1d0e16f7` |
+| 2× NVIDIA GeForce RTX 4090 (47 GB) | `Qwen2.5-7B-Instruct-Q4_K_M.gguf` | 12054.5 | **184.6** | 171.0 | 151.3 | 85.7% | `e1d0e16f7` |
 | NVIDIA RTX 6000 Ada Generation (47 GB) | `Qwen2.5-7B-Instruct-Q4_K_M.gguf` | 10237.1 | **173.1** | 163.0 | 142.5 | 84.4% | `e1d0e16f7` |
 | NVIDIA A100-SXM4-40GB (40 GB) | `Qwen2.5-7B-Instruct-Q4_K_M.gguf` | 5732.4 | **156.3** | 151.3 | 137.0 | 47.0% | `e1d0e16f7` |
 
