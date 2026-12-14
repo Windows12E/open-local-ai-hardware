@@ -1,17 +1,17 @@
 id,gpu_label,vram_gb,bandwidth_gbs,model_file,model_size_gb,pp512_tok_s,tg128_d0_tok_s,tg128_d4k_tok_s,tg128_d16k_tok_s,bw_efficiency_pct,llama_cpp_commit,cuda_version,driver_version,run_date
 1x-nvidia-h100-80gb-hbm3-llama-3.3-70b-instruct-q4_k_m,NVIDIA H100 80GB HBM3,79,3350,Llama-3.3-70B-Instruct-Q4_K_M.gguf,42.51,1125.62,41.89,39.99,37.59,53.2,e1d0e16f7,12.8,615.71.09,2026-12-14
 1x-nvidia-rtx-pro-6000-blackwell-workstation-edition-llama-3.3-70b-instruct-q4_k_m,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,95,1792,Llama-3.3-70B-Instruct-Q4_K_M.gguf,42.51,1062.51,24.91,23.11,22.66,59.1,e1d0e16f7,12.8,595.91.07,2026-12-14
-2x-nvidia-geforce-rtx-4090-llama-3.3-70b-instruct-q4_k_m,2× NVIDIA GeForce RTX 4090,47,2016,Llama-3.3-70B-Instruct-Q4_K_M.gguf,42.51,1510.1,21.54,20.52,19.04,45.4,e1d0e16f7,12.8,610.57.04,2026-12-14
+2x-nvidia-geforce-rtx-4090-llama-3.3-70b-instruct-q4_k_m,2× NVIDIA GeForce RTX 4090,47,1008,Llama-3.3-70B-Instruct-Q4_K_M.gguf,42.51,1510.1,21.54,20.52,19.04,90.8,e1d0e16f7,12.8,610.57.04,2026-12-14
 1x-nvidia-rtx-6000-ada-generation-llama-3.3-70b-instruct-q4_k_m,NVIDIA RTX 6000 Ada Generation,47,960,Llama-3.3-70B-Instruct-Q4_K_M.gguf,42.51,951.92,20.0,19.12,17.71,88.6,e1d0e16f7,12.8,610.57.04,2026-12-14
 1x-nvidia-h100-80gb-hbm3-qwen_qwen3-32b-q4_k_m,NVIDIA H100 80GB HBM3,79,3350,Qwen_Qwen3-32B-Q4_K_M.gguf,19.76,2260.46,75.96,70.99,64.89,44.8,e1d0e16f7,12.8,615.71.09,2026-12-14
 1x-nvidia-geforce-rtx-5090-qwen_qwen3-32b-q4_k_m,NVIDIA GeForce RTX 5090,31,1792,Qwen_Qwen3-32B-Q4_K_M.gguf,19.76,2666.76,71.14,65.07,60.21,78.4,e1d0e16f7,12.8,580.178.04,2026-12-14
 1x-nvidia-rtx-pro-6000-blackwell-workstation-edition-qwen_qwen3-32b-q4_k_m,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,95,1792,Qwen_Qwen3-32B-Q4_K_M.gguf,19.76,2433.25,53.31,47.21,46.32,58.8,e1d0e16f7,12.8,595.91.07,2026-12-14
-2x-nvidia-geforce-rtx-4090-qwen_qwen3-32b-q4_k_m,2× NVIDIA GeForce RTX 4090,47,2016,Qwen_Qwen3-32B-Q4_K_M.gguf,19.76,2991.53,44.84,41.46,36.78,44.0,e1d0e16f7,12.8,610.57.04,2026-12-14
+2x-nvidia-geforce-rtx-4090-qwen_qwen3-32b-q4_k_m,2× NVIDIA GeForce RTX 4090,47,1008,Qwen_Qwen3-32B-Q4_K_M.gguf,19.76,2991.53,44.84,41.46,36.78,87.9,e1d0e16f7,12.8,610.57.04,2026-12-14
 1x-nvidia-rtx-6000-ada-generation-qwen_qwen3-32b-q4_k_m,NVIDIA RTX 6000 Ada Generation,47,960,Qwen_Qwen3-32B-Q4_K_M.gguf,19.76,2122.89,41.79,38.84,34.43,86.0,e1d0e16f7,12.8,610.57.04,2026-12-14
 1x-nvidia-a100-sxm4-40gb-qwen_qwen3-32b-q4_k_m,NVIDIA A100-SXM4-40GB,40,1555,Qwen_Qwen3-32B-Q4_K_M.gguf,19.76,1257.59,40.42,38.68,35.31,51.4,e1d0e16f7,12.8,550.120,2026-12-14
 1x-nvidia-geforce-rtx-5090-qwen2.5-7b-instruct-q4_k_m,NVIDIA GeForce RTX 5090,31,1792,Qwen2.5-7B-Instruct-Q4_K_M.gguf,4.68,16300.43,292.55,271.12,242.84,76.4,e1d0e16f7,12.8,580.178.04,2026-12-14
 1x-nvidia-h100-80gb-hbm3-qwen2.5-7b-instruct-q4_k_m,NVIDIA H100 80GB HBM3,79,3350,Qwen2.5-7B-Instruct-Q4_K_M.gguf,4.68,10611.76,281.99,261.62,233.92,39.4,e1d0e16f7,12.8,615.71.09,2026-12-14
 1x-nvidia-rtx-pro-6000-blackwell-workstation-edition-qwen2.5-7b-instruct-q4_k_m,NVIDIA RTX PRO 6000 Blackwell Workstation Edition,95,1792,Qwen2.5-7B-Instruct-Q4_K_M.gguf,4.68,13033.33,226.31,207.73,193.88,59.1,e1d0e16f7,12.8,595.91.07,2026-12-14
-2x-nvidia-geforce-rtx-4090-qwen2.5-7b-instruct-q4_k_m,2× NVIDIA GeForce RTX 4090,47,2016,Qwen2.5-7B-Instruct-Q4_K_M.gguf,4.68,12054.53,184.57,171.0,151.26,42.8,e1d0e16f7,12.8,610.57.04,2026-12-14
+2x-nvidia-geforce-rtx-4090-qwen2.5-7b-instruct-q4_k_m,2× NVIDIA GeForce RTX 4090,47,1008,Qwen2.5-7B-Instruct-Q4_K_M.gguf,4.68,12054.53,184.57,171.0,151.26,85.7,e1d0e16f7,12.8,610.57.04,2026-12-14
 1x-nvidia-rtx-6000-ada-generation-qwen2.5-7b-instruct-q4_k_m,NVIDIA RTX 6000 Ada Generation,47,960,Qwen2.5-7B-Instruct-Q4_K_M.gguf,4.68,10237.14,173.13,162.98,142.51,84.4,e1d0e16f7,12.8,610.57.04,2026-12-14
 1x-nvidia-a100-sxm4-40gb-qwen2.5-7b-instruct-q4_k_m,NVIDIA A100-SXM4-40GB,40,1555,Qwen2.5-7B-Instruct-Q4_K_M.gguf,4.68,5732.35,156.3,151.3,136.98,47.0,e1d0e16f7,12.8,550.120,2026-12-14
