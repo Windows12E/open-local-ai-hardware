@@ -1,6 +1,6 @@
 {
-  "syncedDate": "2026-12-15",
-  "count": 108,
+  "syncedDate": "2026-12-21",
+  "count": 110,
   "sources": [
     {
       "name": "Jeff Geerling \u2014 ai-benchmarks",
@@ -1092,6 +1092,21 @@
       "licenseUrl": "https://github.com/geerlingguy/ai-benchmarks/blob/main/LICENSE"
     },
     {
+      "id": "geerling-llama-3-2-3b-pi-5-running-macos-amd-rx-580-8gb-gpu",
+      "system": "Pi 5 running macOS (AMD RX 580 8GB)",
+      "hardwareSlug": null,
+      "model": "Llama 3.2:3b",
+      "computeMode": "GPU",
+      "evalTokS": 47.76,
+      "peakPowerW": "137.4W",
+      "runtime": "Ollama / llama.cpp (d=0 eval)",
+      "sourceName": "geerlingguy/ai-benchmarks",
+      "sourceUrl": "https://github.com/geerlingguy/ai-benchmarks/issues/58",
+      "repoUrl": "https://github.com/geerlingguy/ai-benchmarks",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/geerlingguy/ai-benchmarks/blob/main/LICENSE"
+    },
+    {
       "id": "geerling-llama-3-2-3b-pi-500-16gb-intel-arc-b580-gpu",
       "system": "Pi 500+ - 16GB (Intel Arc B580)",
       "hardwareSlug": null,
@@ -1297,6 +1312,21 @@
       "runtime": "Ollama / llama.cpp (d=0 eval)",
       "sourceName": "geerlingguy/ai-benchmarks",
       "sourceUrl": "https://github.com/geerlingguy/ai-benchmarks/issues/12",
+      "repoUrl": "https://github.com/geerlingguy/ai-benchmarks",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/geerlingguy/ai-benchmarks/blob/main/LICENSE"
+    },
+    {
+      "id": "geerling-llama-3-2-3b-pi-5-running-macos-amd-rx-460-4gb-gpu",
+      "system": "Pi 5 running macOS (AMD RX 460 4GB)",
+      "hardwareSlug": null,
+      "model": "Llama 3.2:3b",
+      "computeMode": "GPU",
+      "evalTokS": 7.39,
+      "peakPowerW": null,
+      "runtime": "Ollama / llama.cpp (d=0 eval)",
+      "sourceName": "geerlingguy/ai-benchmarks",
+      "sourceUrl": "https://github.com/geerlingguy/ai-benchmarks/issues/56",
       "repoUrl": "https://github.com/geerlingguy/ai-benchmarks",
       "license": "MIT",
       "licenseUrl": "https://github.com/geerlingguy/ai-benchmarks/blob/main/LICENSE"
