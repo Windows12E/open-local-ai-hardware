@@ -1,6 +1,5 @@
 {
   "license": "CC-BY-4.0",
-  "source": "https://m904.com/benchmarks/",
   "notes": "For multi-GPU layer split (-sm layer), bandwidthGbs reflects the single-card sequential ceiling; aggregateBandwidthGbs reflects total installed card bandwidth.",
   "verified_runs": [
     {
