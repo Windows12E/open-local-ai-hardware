@@ -1,6 +1,5 @@
 {
   "site": "M904",
-  "url": "https://m904.com",
   "updatedDate": "2026-12-21",
   "count": 30,
   "units": [
@@ -36,8 +35,6 @@
       "summary": "NVIDIA\u2019s pocket-sized Grace Blackwell GB10 desktop AI supercomputer with 128 GB unified coherent LPDDR5X memory, 1 PFLOP FP4 compute, and dual 200G ConnectX-7 clustering ports.",
       "differentiator": "Brings native CUDA, TensorRT-LLM, and 2-node 256 GB RoCE clustering to a quiet 1.1-liter gold desktop cube \u2014 trading 273 GB/s decode bandwidth for massive FP4 prefill speed and 200B-class capacity.",
       "officialUrl": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
-      "profileUrl": "https://m904.com/unit/nvidia-dgx-spark/",
-      "imageUrl": "https://m904.com/images/units/nvidia-dgx-spark.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -72,8 +69,6 @@
       "summary": "Whisper-quiet flagship desktop for local LLM inference: the 512 GB unified memory configuration delivers 1,200 GB/s bandwidth with Neural Accelerators integrated into its 80 GPU cores.",
       "differentiator": "Breaks past the 1 TB/s home-desktop barrier \u2014 addressing Apple Silicon\u2019s historical prompt-prefill bottleneck while holding full 671B DeepSeek R1/V3 Q4 quantizations on a single desk.",
       "officialUrl": "https://www.apple.com/mac-studio/",
-      "profileUrl": "https://m904.com/unit/apple-mac-studio-m5-ultra/",
-      "imageUrl": "https://m904.com/images/units/apple-mac-studio-m5-ultra.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -108,8 +103,6 @@
       "summary": "The first desktop computer to put 512 GB of 819 GB/s GPU-accessible unified memory on a home desk \u2014 now a compelling buy on refurbished markets following the M5 Ultra launch.",
       "differentiator": "Runs 400B\u2013671B open-weight frontier models in ~150\u2013250 W from a single wall outlet with mature Apple MLX and llama.cpp support (measured ~17\u201319 tok/s on DeepSeek R1 Q4).",
       "officialUrl": "https://www.apple.com/mac-studio/",
-      "profileUrl": "https://m904.com/unit/apple-mac-studio-m3-ultra/",
-      "imageUrl": "https://m904.com/images/units/apple-mac-studio-m3-ultra.webp",
       "lastVerified": "2026-12-13"
     },
     {
@@ -144,8 +137,6 @@
       "summary": "Apple\u2019s September 2026 successor to the M4 Max Mac Studio: pairs an 18-core CPU and 40-core GPU with per-core Neural Accelerators, 128 GB of 614 GB/s unified memory, PCIe Gen 6 SSD speeds, Wi-Fi 7, and Thunderbolt 5 RDMA.",
       "differentiator": "Delivers 614 GB/s unified memory bandwidth (+12.5% over M4 Max, >2.2\u00d7 Strix Halo/DGX Spark) plus per-core GPU matrix units that slash long-context prompt prefill latency while idling at ~7 W.",
       "officialUrl": "https://www.apple.com/mac-studio/",
-      "profileUrl": "https://m904.com/unit/apple-mac-studio-m5-max/",
-      "imageUrl": "https://m904.com/images/units/apple-mac-studio-m5-max.webp",
       "lastVerified": "2026-12-16"
     },
     {
@@ -180,8 +171,6 @@
       "summary": "Replaced as a new retail model by the M5 Max in September 2026, the discontinued 128 GB / 546 GB/s M4 Max Mac Studio remains a high-value Apple Certified Refurbished and clearance pick for local 32B\u201370B coding models.",
       "differentiator": "At ~$3,479 refurbished (~$1,620 less than a 128 GB M5 Max), M4 Max keeps 89% of M5 Max\u2019s decode bandwidth (546 vs 614 GB/s) and double the bandwidth of Strix Halo/DGX Spark \u2014 trading away M5 GPU Neural Accelerators, Wi-Fi 7, and Gen 6 SSD.",
       "officialUrl": "https://www.apple.com/shop/refurbished/mac/mac-studio",
-      "profileUrl": "https://m904.com/unit/apple-mac-studio-m4-max/",
-      "imageUrl": "https://m904.com/images/units/apple-mac-studio-m4-max.webp",
       "lastVerified": "2026-12-16"
     },
     {
@@ -216,8 +205,6 @@
       "summary": "Repairable 4.5-liter Mini-ITX Linux powerhouse packing AMD\u2019s 16-core Ryzen AI Max+ 395 (40 RDNA 3.5 CUs) and 128 GB of unified 256 GB/s LPDDR5X \u2014 up to 112 GB allocatable to the GPU under Linux.",
       "differentiator": "Even after 2026 LPDDR5X memory price hikes raised the 128 GB tier from $1,999 to $3,449 ($26.9/GB), Framework Desktop remains a standout modular Linux box with quiet 120mm Noctua cooling.",
       "officialUrl": "https://frame.work/desktop",
-      "profileUrl": "https://m904.com/unit/framework-desktop-strix-halo/",
-      "imageUrl": "https://m904.com/images/units/framework-desktop-strix-halo.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -252,8 +239,6 @@
       "summary": "Ultra-compact turnkey AMD Strix Halo mini-PC delivering 128 GB unified LPDDR5X and a 2 TB NVMe SSD straight out of the box with a 140 W performance profile.",
       "differentiator": "Ships completely assembled with dual USB4, 2.5GbE, and a 2 TB NVMe SSD \u2014 though late-2026 LPDDR5X inflation lifted 128 GB retail pricing from $1,799 launch levels to ~$3,499\u2013$3,649.",
       "officialUrl": "https://www.gmktec.com/",
-      "profileUrl": "https://m904.com/unit/gmktec-evo-x2/",
-      "imageUrl": "https://m904.com/images/units/gmktec-evo-x2.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -288,8 +273,6 @@
       "summary": "ASUS\u2019s official partner build of NVIDIA\u2019s GB10 Grace Blackwell AI desktop \u2014 identical 128 GB unified memory, 1 PFLOP FP4, and 200G ConnectX-7 clustering running NVIDIA DGX OS.",
       "differentiator": "Bit-for-bit compute parity with NVIDIA DGX Spark across 128 GB (~$6,950) and the October 2026 64 GB ($4,999) partner SKUs, backed by global ASUS channel availability.",
       "officialUrl": "https://www.asus.com/",
-      "profileUrl": "https://m904.com/unit/asus-ascent-gx10/",
-      "imageUrl": "https://m904.com/images/units/asus-ascent-gx10.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -324,8 +307,6 @@
       "summary": "Dell\u2019s enterprise-supported NVIDIA GB10 mini-supercomputer featuring precision hexagonal front airflow, 128 GB unified memory, ConnectX-7 clustering, and next-business-day ProSupport.",
       "differentiator": "The easiest GB10 desk unit for corporate procurement teams needing Dell ProSupport, rack-shelf mounting kits, and pre-validated enterprise NVIDIA AI Enterprise stacks.",
       "officialUrl": "https://www.dell.com/",
-      "profileUrl": "https://m904.com/unit/dell-pro-max-gb10/",
-      "imageUrl": "https://m904.com/images/units/dell-pro-max-gb10.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -360,8 +341,6 @@
       "summary": "ISV-certified AMD Ryzen AI Max+ PRO 395 workstation with an internal 300 W power supply (no bulky power brick), 128 GB unified memory, and optional 10GbE Flex I/O.",
       "differentiator": "Only shipping Strix Halo mini-PC with a built-in power supply, 5-rack-unit density support, and HP\u2019s newly teased 192 GB G3a successor on the horizon.",
       "officialUrl": "https://www.hp.com/us-en/workstations/z2-mini-a.html",
-      "profileUrl": "https://m904.com/unit/hp-z2-mini-g1a/",
-      "imageUrl": "https://m904.com/images/units/hp-z2-mini-g1a.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -396,8 +375,6 @@
       "summary": "Apple\u2019s September 2026 successor to the M4 Pro Mac mini: upgrades the 5\u00d75-inch aluminum cube to an 18-core CPU, 20-core GPU with per-core Neural Accelerators, 64 GB of 307 GB/s unified memory, Wi-Fi 7, Bluetooth 6, and 2.5GbE.",
       "differentiator": "Lifts unified memory bandwidth +12.5% over M4 Pro and DGX Spark (307 vs 273 GB/s) while adding M5 GPU Neural Accelerators for dramatically faster long-context prompt prefill in a 5 dBA-idle chassis \u2014 though Apple\u2019s $3,199 64 GB SKU sits near refurbished 128 GB M4 Max Mac Studio pricing.",
       "officialUrl": "https://www.apple.com/shop/buy-mac/mac-mini/m5-pro-chip-18-core-cpu-20-core-gpu-64gb-memory-1tb-storage",
-      "profileUrl": "https://m904.com/unit/apple-mac-mini-m5-pro/",
-      "imageUrl": "https://m904.com/images/units/apple-mac-mini-m5-pro.webp",
       "lastVerified": "2026-12-21"
     },
     {
@@ -432,8 +409,6 @@
       "summary": "Replaced as a new Apple retail SKU by the M5 Pro Mac mini in September 2026, the discontinued palm-sized 64 GB / 273 GB/s M4 Pro Mac mini remains a top refurbished & clearance 24/7 server for 32B coding agents and Qwen4-35B-A3B.",
       "differentiator": "Idles at ~5 watts while matching NVIDIA DGX Spark\u2019s 273 GB/s bandwidth \u2014 and clearance/refurbished 64 GB units undercut Apple\u2019s $3,199 64 GB M5 Pro Mac mini by ~$1,000+.",
       "officialUrl": "https://www.apple.com/shop/refurbished/mac",
-      "profileUrl": "https://m904.com/unit/apple-mac-mini-m4-pro/",
-      "imageUrl": "https://m904.com/images/units/apple-mac-mini-m4-pro.webp",
       "lastVerified": "2026-12-21"
     },
     {
@@ -468,8 +443,6 @@
       "summary": "The ultimate portable local LLM workstation: 128 GB unified memory at ~614 GB/s with M5 GPU Neural Accelerators that slash 32K-context prompt prefill times on battery power.",
       "differentiator": "Runs 70B dense and 100B+ MoE coding assistants offline on a flight at ~15\u201340 tok/s without thermal throttling or loud jet-engine laptop fans.",
       "officialUrl": "https://www.apple.com/macbook-pro/",
-      "profileUrl": "https://m904.com/unit/apple-macbook-pro-m5-max/",
-      "imageUrl": "https://m904.com/images/units/apple-macbook-pro-m5-max.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -504,8 +477,6 @@
       "summary": "World\u2019s only 128 GB unified-memory Windows/Linux detachable tablet \u2014 packing AMD\u2019s 40-CU Ryzen AI Max+ 395 inside a 1.2 kg CNC aluminum kickstand chassis.",
       "differentiator": "Lets traveling engineers run 70B local models offline in a backpack for nearly $2,000 less than a 128 GB MacBook Pro.",
       "officialUrl": "https://rog.asus.com/",
-      "profileUrl": "https://m904.com/unit/asus-rog-flow-z13-128gb/",
-      "imageUrl": "https://m904.com/images/units/asus-rog-flow-z13-128gb.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -542,8 +513,6 @@
       "summary": "A Grace Blackwell Ultra GB300 superchip packed into a wall-outlet deskside tower with 748 GB of coherent memory: 252 GB GPU-local HBM3e (7.1 TB/s) plus 496 GB Grace LPDDR5X (396 GB/s) linked over 900 GB/s NVLink-C2C.",
       "differentiator": "Models fitting within the 252 GB HBM3e tier run at multi-terabyte/sec speeds, while 400B\u2013671B models spill smoothly into the 496 GB LPDDR5X tier over NVLink-C2C without PCIe bottlenecks.",
       "officialUrl": "https://www.nvidia.com/en-us/products/workstations/dgx-station/",
-      "profileUrl": "https://m904.com/unit/nvidia-dgx-station-gb300/",
-      "imageUrl": "https://m904.com/images/units/nvidia-dgx-station-gb300.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -578,8 +547,6 @@
       "summary": "NVIDIA\u2019s next-generation consumer flagship built on TSMC 3nm Rubin architecture (codename GR202), widely tipped to push consumer VRAM to 48 GB GDDR7 above 2.2 TB/s.",
       "differentiator": "A jump from 32 GB (RTX 5090) to 48 GB GDDR7 would finally let a single consumer GeForce card run 70B Q4 local LLMs at >55 tok/s with massive context.",
       "officialUrl": "https://www.nvidia.com/en-us/geforce/",
-      "profileUrl": "https://m904.com/unit/nvidia-rtx-6090/",
-      "imageUrl": "https://m904.com/images/units/nvidia-rtx-6090.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -614,8 +581,6 @@
       "summary": "AMD\u2019s Ryzen AI Max+ PRO 495 (\"Gorgon Halo\") pushes unified LPDDR5X capacity to 192 GB (up to 160 GB allocatable to the 40-CU Radeon 8065S iGPU) in the newly announced HP Z2 Mini G3a and Framework Desktop.",
       "differentiator": "Breaks the 128 GB x86 mini-PC ceiling \u2014 fitting Qwen3-235B-A22B Q4_K_M (~144 GB) completely inside a single 2.87 L internal-PSU workstation or Mini-ITX desktop.",
       "officialUrl": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-brings-ai-closer-to-where-work-happens.html",
-      "profileUrl": "https://m904.com/unit/amd-gorgon-halo-192gb/",
-      "imageUrl": "https://m904.com/images/units/amd-gorgon-halo-192gb.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -650,8 +615,6 @@
       "summary": "Intel\u2019s purpose-built Xe3P AI inference PCIe card packing a massive 160 GB of cost-effective LPDDR5X memory onto a single air-cooled card for high-capacity token serving.",
       "differentiator": "Targets the exact gap between expensive 96 GB HBM/GDDR7 workstation GPUs and slow CPU offloading \u2014 putting 160 GB of dedicated inference memory in one PCIe slot.",
       "officialUrl": "https://www.intel.com/",
-      "profileUrl": "https://m904.com/unit/intel-crescent-island-gpu/",
-      "imageUrl": "https://m904.com/images/units/intel-crescent-island-gpu.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -688,8 +651,6 @@
       "summary": "Jim Keller\u2019s open-source RISC-V AI desktop workstation: four liquid-cooled Tenstorrent Blackhole P150 accelerators delivering 128 GB GDDR6 and direct 800G Ethernet mesh interconnects without CUDA lock-in.",
       "differentiator": "Built from the silicon up for open-source MLIR/TT-Metal compilers and multi-chip Ethernet scaling \u2014 no NVIDIA driver walls and whisper-quiet liquid cooling.",
       "officialUrl": "https://tenstorrent.com/",
-      "profileUrl": "https://m904.com/unit/tenstorrent-blackhole-quietbox/",
-      "imageUrl": "https://m904.com/images/units/tenstorrent-blackhole-quietbox.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -726,8 +687,6 @@
       "summary": "George Hotz\u2019s minimalist open-frame local deep-learning appliance updated for Blackwell \u2014 packing four RTX 5090 GPUs (128 GB GDDR7; 1,792 GB/s per card / 7,168 GB/s aggregate under tensor parallel) into a 15A/20A home wall box.",
       "differentiator": "High aggregate GDDR7 capacity and FP4 training/vLLM tensor-parallel throughput compared to enterprise H100/B200 servers. Note: default llama.cpp layer-split (-sm layer) executes sequentially at single-card 1,792 GB/s bandwidth; scaling past 1 card requires -sm row or vLLM TP=4.",
       "officialUrl": "https://tinygrad.org/#tinybox",
-      "profileUrl": "https://m904.com/unit/tinybox-v2-5090/",
-      "imageUrl": "https://m904.com/images/units/tinybox-v2-5090.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -762,8 +721,6 @@
       "summary": "The single-card holy grail for local AI workstations: 96 GB of ECC GDDR7 memory on a 512-bit bus at 1,792 GB/s, fitting full 70B\u2013120B Q4/Q8 models and massive video-generation pipelines in one PCIe slot.",
       "differentiator": "Triples the RTX 5090\u2019s VRAM to 96 GB with ECC reliability and a 300 W Max-Q blower variant that lets builders stack 4 cards (384 GB GDDR7) inside one desktop tower.",
       "officialUrl": "https://www.nvidia.com/en-us/workstations/rtx-pro-6000-blackwell-workstation-edition/",
-      "profileUrl": "https://m904.com/unit/nvidia-rtx-pro-6000-blackwell/",
-      "imageUrl": "https://m904.com/images/units/nvidia-rtx-pro-6000-blackwell.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -798,8 +755,6 @@
       "summary": "The fastest consumer AI GPU ever shipped: 32 GB GDDR7 at a blistering 1,792 GB/s bandwidth with native FP4 Tensor Cores that chew through 32B models, Flux/Wan video gen, and Whisper in milliseconds.",
       "differentiator": "78% higher memory bandwidth than the RTX 4090 and native NVFP4 hardware acceleration make the RTX 5090 unbeatable for sub-32 GB models, image/video generation, and rapid prompt prefill.",
       "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
-      "profileUrl": "https://m904.com/unit/nvidia-rtx-5090/",
-      "imageUrl": "https://m904.com/images/units/nvidia-rtx-5090.webp",
       "lastVerified": "2026-12-21"
     },
     {
@@ -836,8 +791,6 @@
       "summary": "The ultimate disruptor in $/GB VRAM: two Intel Battlemage BMG-G21 GPUs fused onto one dual-slot blower card for 48 GB total GDDR6 starting near \u20ac1,500 / ~$1,500\u2013$2,150.",
       "differentiator": "Gives home-lab builders 48 GB of dedicated GPU VRAM in a single slot (requires PCIe x8/x8 bifurcation) \u2014 available in Turbo blower, passive, and single-slot liquid variants at a fraction of RTX 5090 street prices.",
       "officialUrl": "https://www.intel.com/",
-      "profileUrl": "https://m904.com/unit/intel-arc-pro-b60-dual-48gb/",
-      "imageUrl": "https://m904.com/images/units/intel-arc-pro-b60-dual-48gb.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -872,8 +825,6 @@
       "summary": "AMD\u2019s RDNA 4 workstation GPU built for multi-card local AI towers: 32 GB GDDR6, native FP8/BF16 matrix acceleration, and a slim 2-slot blower shroud at $1,299.",
       "differentiator": "Drops a brand-new 32 GB workstation card $700 below the RTX 5090\u2019s $1,999 launch MSRP (and $5,000+ below Dec 2026 street pricing) \u2014 letting builders assemble a 4-card 128 GB ROCm Linux server for roughly $5,200 in GPUs.",
       "officialUrl": "https://www.amd.com/",
-      "profileUrl": "https://m904.com/unit/amd-radeon-ai-pro-r9700/",
-      "imageUrl": "https://m904.com/images/units/amd-radeon-ai-pro-r9700.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -908,8 +859,6 @@
       "summary": "Blazing-fast 960 GB/s GDDR7 Blackwell card with native NVFP4 support \u2014 fast for 14B\u201324B local models, voice agents, and Flux generation, though capped at 16 GB VRAM and severely marked up above $999 MSRP in late 2026.",
       "differentiator": "Delivers nearly 1 TB/s bandwidth in a compact 360 W card, but at ~$2,099 Dec 2026 street pricing ($131/GB) heavy LLM builders get 2\u00d7\u20133\u00d7 the VRAM for less with a $1,299 AMD R9700 (32 GB), $1,500\u2013$2,150 Intel B60 Dual (48 GB), or used RTX 3090/4090.",
       "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/",
-      "profileUrl": "https://m904.com/unit/nvidia-rtx-5080/",
-      "imageUrl": "https://m904.com/images/units/nvidia-rtx-5080.webp",
       "lastVerified": "2026-12-21"
     },
     {
@@ -944,8 +893,6 @@
       "summary": "The legendary Ada Lovelace workhorse that defined local AI: 24 GB GDDR6X at 1,008 GB/s with rock-solid FP8 Tensor Cores and universal software optimization.",
       "differentiator": "Even in late 2026, a pair of used RTX 4090s (48 GB total at >2 TB/s combined) powers countless indie 70B coding rigs and ComfyUI servers.",
       "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
-      "profileUrl": "https://m904.com/unit/nvidia-rtx-4090/",
-      "imageUrl": "https://m904.com/images/units/nvidia-rtx-4090.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -980,8 +927,6 @@
       "summary": "The undisputed budget value legend of /r/LocalLLaMA: 24 GB of 936 GB/s GDDR6X VRAM with hardware NVLink support for ~$650\u2013$750 used.",
       "differentiator": "Dual used RTX 3090s give you 48 GB of 936 GB/s CUDA VRAM (running 70B Q4 at ~22\u201328 tok/s!) for ~$1,400 total \u2014 still beating almost every brand-new mini-PC on raw decode speed.",
       "officialUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090/",
-      "profileUrl": "https://m904.com/unit/nvidia-rtx-3090/",
-      "imageUrl": "https://m904.com/images/units/nvidia-rtx-3090.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -1016,8 +961,6 @@
       "summary": "NVIDIA\u2019s next-gen Blackwell edge supercomputer for physical AI and humanoid robotics: 128 GB unified LPDDR5X at 273 GB/s and 2,070 FP4 TFLOPS inside a configurable 40\u2013130 W module.",
       "differentiator": "Delivers 7.5\u00d7 the AI compute of Jetson AGX Orin for running real-time Vision-Language-Action (VLA) models, multi-camera SLAM, and local LLMs directly on mobile robots or silent edge boxes.",
       "officialUrl": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
-      "profileUrl": "https://m904.com/unit/nvidia-jetson-agx-thor/",
-      "imageUrl": "https://m904.com/images/units/nvidia-jetson-agx-thor.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -1052,8 +995,6 @@
       "summary": "Compact gateway to real CUDA edge AI: 67 INT8 TOPS, 8 GB 102 GB/s unified memory, and 25 W Super mode running 3B\u20138B local LLMs, Whisper, and live vision pipelines.",
       "differentiator": "Even after NVIDIA\u2019s July 2026 hike from $249 to $399, Orin Nano Super remains the most accessible full-CUDA robotics and 25 W smart-home edge kit.",
       "officialUrl": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
-      "profileUrl": "https://m904.com/unit/nvidia-jetson-orin-nano-super/",
-      "imageUrl": "https://m904.com/images/units/nvidia-jetson-orin-nano-super.webp",
       "lastVerified": "2026-12-14"
     },
     {
@@ -1088,8 +1029,6 @@
       "summary": "Credit-card-sized open Linux edge AI stack pairing Raspberry Pi 5 (up to 16 GB RAM) with the dedicated Hailo-10H NPU AI HAT+ 2 (8 GB on-HAT RAM + 40 INT4 TOPS) for sub-15 W offline LLMs.",
       "differentiator": "Dedicated 8 GB RAM right on the Hailo-10H AI HAT+ 2 offloads small 1.5B\u20137B LLMs, VLMs, and multi-stream camera analytics while sipping just 10\u201315 watts.",
       "officialUrl": "https://www.raspberrypi.com/products/ai-hat/",
-      "profileUrl": "https://m904.com/unit/raspberry-pi-5-ai-hat/",
-      "imageUrl": "https://m904.com/images/units/raspberry-pi-5-ai-hat.webp",
       "lastVerified": "2026-12-12"
     }
   ]
